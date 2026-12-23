@@ -1,0 +1,44 @@
+[
+  {
+    "method": "complete",
+    "dataset": "gsm8k",
+    "avg_replication_count": 20.46,
+    "task_focus_pct": 34.4,
+    "avg_prompt_tokens": 6330.4
+  },
+  {
+    "method": "llm_debate",
+    "dataset": "gsm8k",
+    "avg_replication_count": 20.0,
+    "task_focus_pct": 34.3,
+    "avg_prompt_tokens": 6368.0
+  },
+  {
+    "method": "g_designer",
+    "dataset": "gsm8k",
+    "avg_replication_count": 20.81,
+    "task_focus_pct": 34.3,
+    "avg_prompt_tokens": 6265.6
+  },
+  {
+    "method": "agentprune",
+    "dataset": "gsm8k",
+    "avg_replication_count": 14.68,
+    "task_focus_pct": 44.9,
+    "avg_prompt_tokens": 4746.3
+  },
+  {
+    "method": "agentdropout",
+    "dataset": "gsm8k",
+    "avg_replication_count": 15.37,
+    "task_focus_pct": 40.8,
+    "avg_prompt_tokens": 4690.2
+  },
+  {
+    "method": "evohyper",
+    "dataset": "gsm8k",
+    "avg_replication_count": 1.73,
+    "task_focus_pct": 84.6,
+    "avg_prompt_tokens": 1534.0
+  }
+]
